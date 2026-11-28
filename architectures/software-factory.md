@@ -1,10 +1,12 @@
-[← Back to portfolio](../README.md) · Reference Architectures
+[← Back to portfolio](../README.md) · Reference Designs
 
 # AI-Native Software Delivery Factory
 
 **AI SDLC · GitOps · Approval Gates**
 
-Proof-of-concept design for a multi-agent "software factory" — program management, product specification, testing, and runtime engineering each as a specialised agent, communicating over a shared bus.
+> **Status: proposed reference design.** A design pattern, not a description of a delivered client system.
+
+Proposed reference design for a multi-agent "software factory" — program management, product specification, testing, and runtime engineering each as a specialised agent, communicating over a shared bus.
 
 ## The Enterprise Problem
 AI coding assistants are individual-productivity tools. The harder problem — turning a business epic into a deployed, governed application — still requires several specialist roles (product owner, QA lead, platform engineer, program manager).

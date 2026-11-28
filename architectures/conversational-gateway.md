@@ -1,10 +1,12 @@
-[← Back to portfolio](../README.md) · Reference Architectures
+[← Back to portfolio](../README.md) · Reference Designs
 
 # Conversational Gateway for Organisational Automation
 
 **AI Gateway · Automation Surface**
 
-Architectural design for a single chat surface where employees talk things through with an assistant and run company-defined automations — every automation a pluggable workflow agent.
+> **Status: proposed reference design.** A design pattern, not a description of a delivered client system.
+
+Proposed reference design for a single chat surface where employees talk things through with an assistant and run company-defined automations — every automation a pluggable workflow agent.
 
 ## The Enterprise Problem
 Public AI chat tools are great for conversation but can't kick off internal actions and don't know about private systems. Internal automation scripts exist but are scattered across wikis, runbooks, and Slack threads.

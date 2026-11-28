@@ -1,10 +1,12 @@
-[← Back to portfolio](../README.md) · Reference Architectures
+[← Back to portfolio](../README.md) · Reference Designs
 
 # Shared Enterprise Inference Platform
 
 **AI Platform · Cost Governance · Security**
 
-Reference architecture for a centrally managed AI inference platform — replacing per-team GPU sprawl with one governed endpoint designed for global use across demos, proofs-of-concept, and production workloads.
+> **Status: proposed reference design.** A design pattern, not a description of a delivered client system.
+
+Proposed reference design for a centrally managed AI inference platform — replacing per-team GPU sprawl with one governed endpoint designed for global use across demos, proofs-of-concept, and production workloads.
 
 ## The Enterprise Problem
 Teams provision their own GPU instances. Most sit idle. Different teams run different model versions with different configurations — demos to customers stop being reproducible. Each ad-hoc setup has its own security posture.

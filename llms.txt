@@ -2,7 +2,7 @@
 
 > Sachidananda Karkala is an enterprise AI platform architect based in Singapore, with more than 26 years of experience in enterprise architecture across media, telecom and cloud. He designs governed AI platforms and builds them end to end. His VeriClaims AI won the SuperAI 2026 NEXT Hackathon.
 
-Last updated: 2026-11-25
+Last updated: 2026-11-29
 Website: https://sachikarkala.online/
 Contact: sachi.achar@gmail.com
 Portfolio source and case studies: https://github.com/sachiachar/sachidananda-karkala
@@ -11,7 +11,9 @@ Portfolio source and case studies: https://github.com/sachiachar/sachidananda-ka
 - Enterprise Architect, Advanced Technology Group, Akamai Technologies (February 2022 – present). Leads AI innovation and architecture blueprints for enterprise customers; advised 20+ strategic media and retail customers across Asia-Pacific.
 
 ## AI systems built in 2026
-- [VeriClaims AI](https://vericlaims.vercel.app): AI agent swarm that verifies returns, insurance cover and claims from tamper-evident video. Winner, SuperAI 2026 NEXT Hackathon.
+Demo videos: VeriClaims AI https://youtu.be/mnKomTiBa6I · Anvaya https://youtu.be/jXuHT3K4yTs · Usra https://youtu.be/TpLaenci0r4
+
+- [VeriClaims AI](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md): AI agent swarm that verifies returns, insurance cover and claims from tamper-evident video. Winner, SuperAI 2026 NEXT Hackathon.
 - [Anvaya](https://anvaya-saathi.web.app): Governed multi-agent AI companion that hands a family's financial records over safely.
 - [InsideEdge](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/insidedge.md): AI-authored, multilingual lobby TV channel composed live by a crew of agents.
 - [Vouch](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vouch.md): Professional network where standing is derived only from records other people signed.
@@ -19,7 +21,14 @@ Portfolio source and case studies: https://github.com/sachiachar/sachidananda-ka
 - [TribeRoots](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/triberoots.md): Multi-tenant community platform with server-side roles, migrated live to Postgres.
 - [Usra](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/usra.md): Privacy-first household digital twin with layered AI safety checks.
 
-## Reference architectures
+## Writing
+- [What a Sentence Forgets: Preserving Context in Document Ingestion](https://www.akamai.com/blog/ai/2026/oct/sentence-forgets-preserving-context-document-ingestion) — Akamai blog · 15 Oct 2026. Naive chunking strips headings, referents and citations before text ever reaches a RAG system. Five production ingestion faults, and the parse-time fixes for each.
+- [Vector Search Can't Tell "Yes" from "No"](https://www.akamai.com/blog/ai/2026/oct/vector-search-cant-tell-yes-from-no) — Akamai blog · 6 Oct 2026. Embedding similarity scores contradictory sentences almost as high as paraphrases — so RAG returns conflicting answers. What to put alongside vector search.
+- [Autonomous Software Development Factory](https://sachikarkala.substack.com/p/autonomous-software-development-factory) — Substack · 19 Mar 2026. A design for an AI software factory: specialised agents across the SDLC under a governing kernel, with a control plane for policy and approval gates, and a data plane for execution.
+- [Co-pilot, Not Autopilot (Yet): Architecting Resilient Systems with AI Agents](https://sachikarkala.substack.com/p/co-pilot-not-autopilot-architecting) — Substack · 27 Feb 2026. Why AI coding agents need a governed, phased runbook — requirements, architecture, infrastructure, operations — with the mistakes agents made on a real log-analytics build.
+- All Substack posts: https://sachikarkala.substack.com
+
+## Proposed reference designs (patterns, not delivered client systems)
 - [Shared Enterprise Inference Platform](https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/shared-inference-platform.md): one governed, cost-attributed AI endpoint replacing per-team GPU sprawl.
 - [AI Identity & Access](https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/identity-access.md): per-tool, per-role authorisation for AI agents.
 - [Enterprise Knowledge Layer](https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/knowledge-layer.md): a knowledge graph that scores its own quality.
@@ -73,6 +82,9 @@ Sachidananda Karkala completed a post-graduate programme in AI and machine learn
 
 ### What is Anvaya?
 Anvaya is a governed multi-agent AI companion built by Sachidananda Karkala for the AI Builder Cup 2026. It helps families record accounts, nominees and wishes, and hands them over safely. Fifteen agents run behind one gateway, and two human reviewers approve every release.
+
+### What has Sachidananda Karkala written about AI?
+Sachidananda Karkala writes technical articles on the Akamai blog about production AI. Topics include preserving context in document ingestion for RAG, which cut a fragment rate from 43% to 1%, and why vector search cannot tell contradictions from paraphrases.
 
 ### How can I contact Sachidananda Karkala?
 You can contact Sachidananda Karkala by email at sachi.achar@gmail.com. He welcomes conversations about enterprise AI platforms, governed AI agents and large-scale architecture. His project write-ups and architecture diagrams are on GitHub at github.com/sachiachar/sachidananda-karkala.

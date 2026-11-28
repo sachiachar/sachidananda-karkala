@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sachidananda Karkala · Enterprise AI Platform Architect</title>
+<title>Sachidananda Karkala · Hands-on AI Engineering Lead &amp; Architect</title>
 <meta name="description" content="Sachidananda Karkala is an enterprise AI platform architect in Singapore with 26+ years in media, telecom and cloud. He designs and builds governed AI platforms; his VeriClaims AI won the SuperAI 2026 NEXT Hackathon.">
-<meta property="og:title" content="Sachidananda Karkala · Enterprise AI Platform Architect">
-<meta property="og:description" content="I design the platforms enterprises run AI on — and then I build them.">
+<meta property="og:title" content="Sachidananda Karkala · Hands-on AI Engineering Lead &amp; Architect">
+<meta property="og:description" content="I build production AI systems — and the platforms they run on.">
 <link rel="canonical" href="https://sachikarkala.online/">
 <meta name="author" content="Sachidananda Karkala">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -21,8 +21,8 @@
 <meta property="profile:first_name" content="Sachidananda">
 <meta property="profile:last_name" content="Karkala">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sachidananda Karkala · Enterprise AI Platform Architect">
-<meta name="twitter:description" content="I design the platforms enterprises run AI on — and then I build them.">
+<meta name="twitter:title" content="Sachidananda Karkala · Hands-on AI Engineering Lead &amp; Architect">
+<meta name="twitter:description" content="I build production AI systems — and the platforms they run on.">
 <meta name="twitter:image" content="https://sachikarkala.online/assets/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -44,7 +44,7 @@
    "url": "https://sachikarkala.online/",
    "name": "Sachidananda Karkala · Enterprise AI Platform Architect",
    "dateCreated": "2026-11-25",
-   "dateModified": "2026-11-25",
+   "dateModified": "2026-11-29",
    "mainEntity": {
     "@id": "https://sachikarkala.online/#person"
    },
@@ -106,7 +106,8 @@
    ],
    "sameAs": [
     "https://github.com/sachiachar/sachidananda-karkala",
-    "https://github.com/sachiachar"
+    "https://github.com/sachiachar",
+    "https://sachikarkala.substack.com"
    ]
   },
   {
@@ -121,12 +122,19 @@
       "@type": "CreativeWork",
       "name": "VeriClaims AI",
       "description": "AI agent swarm that verifies returns, insurance cover and claims from tamper-evident video.",
-      "url": "https://vericlaims.vercel.app",
+      "url": "https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md",
       "creator": {
        "@id": "https://sachikarkala.online/#person"
       },
       "dateCreated": "2026",
-      "award": "Winner, SuperAI 2026 NEXT Hackathon"
+      "award": "Winner, SuperAI 2026 NEXT Hackathon",
+      "video": {
+       "@type": "VideoObject",
+       "name": "VeriClaims AI demo",
+       "embedUrl": "https://www.youtube-nocookie.com/embed/mnKomTiBa6I",
+       "contentUrl": "https://youtu.be/mnKomTiBa6I",
+       "thumbnailUrl": "https://sachikarkala.online/assets/vericlaims-poster.jpg"
+      }
      }
     },
     {
@@ -140,7 +148,14 @@
       "creator": {
        "@id": "https://sachikarkala.online/#person"
       },
-      "dateCreated": "2026"
+      "dateCreated": "2026",
+      "video": {
+       "@type": "VideoObject",
+       "name": "Anvaya demo",
+       "embedUrl": "https://www.youtube-nocookie.com/embed/jXuHT3K4yTs",
+       "contentUrl": "https://youtu.be/jXuHT3K4yTs",
+       "thumbnailUrl": "https://i.ytimg.com/vi/jXuHT3K4yTs/hqdefault.jpg"
+      }
      }
     },
     {
@@ -210,7 +225,14 @@
       "creator": {
        "@id": "https://sachikarkala.online/#person"
       },
-      "dateCreated": "2026"
+      "dateCreated": "2026",
+      "video": {
+       "@type": "VideoObject",
+       "name": "Usra demo",
+       "embedUrl": "https://www.youtube-nocookie.com/embed/TpLaenci0r4",
+       "contentUrl": "https://youtu.be/TpLaenci0r4",
+       "thumbnailUrl": "https://i.ytimg.com/vi/TpLaenci0r4/hqdefault.jpg"
+      }
      }
     }
    ]
@@ -219,7 +241,7 @@
    "@type": "FAQPage",
    "@id": "https://sachikarkala.online/#faq",
    "datePublished": "2026-11-25",
-   "dateModified": "2026-11-25",
+   "dateModified": "2026-11-29",
    "mainEntity": [
     {
      "@type": "Question",
@@ -322,6 +344,15 @@
     },
     {
      "@type": "Question",
+     "name": "What has Sachidananda Karkala written about AI?",
+     "url": "https://sachikarkala.online/#faq-writing",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sachidananda Karkala writes technical articles on the Akamai blog about production AI. Topics include preserving context in document ingestion for RAG, which cut a fragment rate from 43% to 1%, and why vector search cannot tell contradictions from paraphrases."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "How can I contact Sachidananda Karkala?",
      "url": "https://sachikarkala.online/#faq-contact",
      "acceptedAnswer": {
@@ -330,6 +361,54 @@
      }
     }
    ]
+  },
+  {
+   "@type": "BlogPosting",
+   "headline": "What a Sentence Forgets: Preserving Context in Document Ingestion",
+   "url": "https://www.akamai.com/blog/ai/2026/oct/sentence-forgets-preserving-context-document-ingestion",
+   "datePublished": "2026-10-15",
+   "author": {
+    "@id": "https://sachikarkala.online/#person"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Akamai Technologies"
+   },
+   "description": "Naive chunking strips headings, referents and citations before text ever reaches a RAG system. Five production ingestion faults, and the parse-time fixes for each."
+  },
+  {
+   "@type": "BlogPosting",
+   "headline": "Vector Search Can't Tell \"Yes\" from \"No\"",
+   "url": "https://www.akamai.com/blog/ai/2026/oct/vector-search-cant-tell-yes-from-no",
+   "datePublished": "2026-10-06",
+   "author": {
+    "@id": "https://sachikarkala.online/#person"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Akamai Technologies"
+   },
+   "description": "Embedding similarity scores contradictory sentences almost as high as paraphrases — so RAG returns conflicting answers. What to put alongside vector search."
+  },
+  {
+   "@type": "BlogPosting",
+   "headline": "Autonomous Software Development Factory",
+   "url": "https://sachikarkala.substack.com/p/autonomous-software-development-factory",
+   "datePublished": "2026-03-19",
+   "author": {
+    "@id": "https://sachikarkala.online/#person"
+   },
+   "description": "A design for an AI software factory: specialised agents across the SDLC under a governing kernel, with a control plane for policy and approval gates, and a data plane for execution."
+  },
+  {
+   "@type": "BlogPosting",
+   "headline": "Co-pilot, Not Autopilot (Yet): Architecting Resilient Systems with AI Agents",
+   "url": "https://sachikarkala.substack.com/p/co-pilot-not-autopilot-architecting",
+   "datePublished": "2026-02-27",
+   "author": {
+    "@id": "https://sachikarkala.online/#person"
+   },
+   "description": "Why AI coding agents need a governed, phased runbook — requirements, architecture, infrastructure, operations — with the mistakes agents made on a real log-analytics build."
   }
  ]
 }
@@ -397,7 +476,14 @@
   .btn:hover { text-decoration: none; border-color: var(--muted); }
   .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
   .btn.primary:hover { filter: brightness(1.08); }
-  @media (max-width: 820px) { nav.links { display: none; } header.nav .btn { margin-left: auto; } }
+  @media (max-width: 820px) {
+    header.nav .wrap { flex-wrap: wrap; height: auto; padding-top: 10px; gap: 8px 16px; }
+    header.nav .btn { margin-left: auto; padding: 8px 14px; }
+    nav.links { order: 3; width: 100%; margin: 0; overflow-x: auto; white-space: nowrap; padding: 2px 0 10px; gap: 18px; scrollbar-width: none; }
+    nav.links::-webkit-scrollbar { display: none; }
+    .meta { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: baseline; }
+    .meta dt { margin-top: 0; } .meta .links a { display: inline-block; margin: 0 14px 4px 0; }
+  }
 
   /* Hero */
   .hero { padding: 88px 0 56px; display: grid; grid-template-columns: 1fr 220px; gap: 56px; align-items: center; }
@@ -428,6 +514,7 @@
 
   /* Sections */
   section { padding: 88px 0 0; scroll-margin-top: 60px; }
+  section.band { padding-top: 72px; }
   .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
   h2 { font: 700 clamp(28px, 3.4vw, 36px)/1.2 var(--serif); letter-spacing: -0.02em; margin: 10px 0 14px; }
   .intro { color: var(--muted); max-width: 680px; margin: 0 0 36px; }
@@ -514,11 +601,70 @@
   .creds li { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .creds .yr { color: var(--muted); font-size: 14px; white-space: nowrap; }
 
+  /* Credibility strip */
+  .creds-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 26px; font-size: 14px; color: var(--muted); }
+  .creds-strip b { color: var(--ink); font-weight: 600; }
+  .creds-strip span.sep { width: 4px; height: 4px; border-radius: 50%; background: var(--line); }
+
+  /* Video facade: loads YouTube only on click */
+  .video { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 4px 0 18px;
+    border: 0; padding: 0; border-radius: 12px; overflow: hidden; cursor: pointer; background: #000; }
+  .video img { width: 100%; height: 100%; object-fit: cover; opacity: .88; transition: opacity .2s, transform .3s; }
+  .video:hover img { opacity: 1; transform: scale(1.015); }
+  .video .play { position: absolute; inset: 0; display: grid; place-items: center; }
+  .video .play span { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 999px;
+    background: rgba(255,255,255,.94); color: #1c1d1f; font: 600 15px var(--sans); box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+  .video .play span::before { content: ""; border-left: 12px solid var(--accent); border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  @media (prefers-reduced-motion: reduce) { .video img { transition: none; } .video:hover img { transform: none; } }
+
+  /* Writing */
+  .post { display: flex; flex-direction: column; color: var(--ink); transition: border-color .15s, transform .15s; }
+  .post:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-2px); }
+  .post .src { font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .post h3 { font-size: 20px; line-height: 1.3; margin: 10px 0 10px; }
+  .post p { flex: 1; }
+  .post .more { margin-top: 16px; font-size: 14px; color: var(--accent); font-weight: 500; }
+  .post .metric { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+
+  /* Older roles */
+  details.older { margin: 0 0 0 32px; }
+  details.older > summary { margin-bottom: 24px; }
+  details.older .job { padding-left: 0; }
+  details.older .job::before { left: -38px; }
+
+  /* Architecture thumbnails */
+  .thumb { display: block; aspect-ratio: 16 / 7; margin: 4px 0 18px; border: 1px solid var(--line); border-radius: 12px;
+    background: #fff; overflow: hidden; transition: border-color .15s; }
+  .thumb img { width: 100%; height: 100%; object-fit: contain; padding: 14px; box-sizing: border-box; }
+  .thumb:hover { border-color: var(--accent); }
+
+  /* Dark band (full width, no horizontal scroll) */
+  .band { --band: #0e2422; background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax);
+    margin-top: 88px; padding: 72px 0 80px; color: #e9f1ef; }
+  .band .eyebrow { color: #8fd0c7; }
+  .band h2 { color: #fff; }
+  .band .intro { color: #a9bfbb; }
+  .band .card { background: #15302d; border-color: #24423f; }
+  .band .post { color: #f2f6f5; }
+  .band .post p { color: #b5c8c4; }
+  .band .post:hover { border-color: #8fd0c7; }
+  .band .post .src, .band .post .more { color: #8fd0c7; }
+  .band .post .metric { background: #1f4a46; color: #c9ece6; }
+  .band .btn { background: transparent; color: #fff; border-color: #3b5f5b; }
+  .band .btn:hover { border-color: #8fd0c7; }
+  @media (prefers-color-scheme: dark) { .band { --band: #0b1817; } }
+
   /* About + FAQ */
-  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-  .about p { margin: 0; font-size: 17px; }
+  .about { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+  .about-text p { margin: 0 0 14px; font-size: 17px; }
+  .about-text p.updated { font-size: 13px; margin-top: 4px; }
+  .bring { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .bring li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .bring b { display: block; font-size: 16px; margin-bottom: 4px; }
+  .bring span { color: var(--muted); font-size: 15px; }
   @media (max-width: 820px) { .about { grid-template-columns: 1fr; } }
-  .updated { color: var(--muted); font-size: 13px; margin: 20px 0 0; }
+  .updated { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
   .faqs { border-top: 1px solid var(--line); }
   .faq { margin: 0; border-bottom: 1px solid var(--line); }
   .faq summary { padding: 18px 0; color: var(--ink); display: flex; gap: 12px; align-items: baseline; }
@@ -549,6 +695,8 @@
     <a class="brand" href="#top">Sachidananda Karkala</a>
     <nav class="links" aria-label="Sections">
       <a href="#work">Work</a>
+      <a href="#writing">Writing</a>
+      <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#approach">Approach</a>
       <a href="#skills">Skills</a>
@@ -564,104 +712,33 @@
   <!-- Hero -->
   <div class="hero">
     <div>
-      <div class="status">Enterprise AI Platform Architect · Singapore</div>
-      <h1>I design the platforms enterprises run AI on — <em>and then I build them.</em></h1>
-      <p class="lede">26 years of turning complex enterprise problems into architectures that ship: from protocol stacks and telecom platforms to cloud media transformations — and now governed, auditable AI systems built end to end.</p>
+      <div class="status">Hands-on AI engineering lead &amp; architect · Singapore</div>
+      <h1>I build production AI systems — <em>and the platforms they run on.</em></h1>
+      <p class="lede">Agent systems, RAG pipelines and evaluation, built end to end in TypeScript, Python and Rust — with 26 years of enterprise architecture behind every design decision. My VeriClaims AI won the SuperAI 2026 NEXT Hackathon.</p>
       <div class="cta">
-        <a class="btn primary" href="mailto:sachi.achar@gmail.com">Email me</a>
-        <a class="btn" href="#work">See the work</a>
+        <a class="btn primary" href="#work">See the work</a>
+        <a class="btn" href="mailto:sachi.achar@gmail.com">Email me</a>
         <a class="btn" href="https://github.com/sachiachar/sachidananda-karkala">GitHub portfolio</a>
       </div>
+      <div class="creds-strip"><span>Career at</span><b>Akamai</b><span class="sep"></span><b>MediaKind</b><span class="sep"></span><b>Ericsson</b><span class="sep"></span><b>Huawei</b></div>
     </div>
     <img class="portrait" src="assets/profile.jpg" alt="Sachidananda Karkala" width="220" height="220">
   </div>
 
   <!-- Stats -->
   <div class="stats" role="list">
-    <div class="stat" role="listitem"><b>26+</b><span>years in enterprise architecture</span></div>
+    <div class="stat" role="listitem"><b>1st</b><span>place, SuperAI 2026 NEXT Hackathon, with VeriClaims AI</span></div>
+    <div class="stat" role="listitem"><b>7</b><span>AI systems built end to end in 2026, three with demo videos</span></div>
+    <div class="stat" role="listitem"><b>4</b><span>technical articles on production AI: RAG, vector search, AI agents</span></div>
+    <div class="stat" role="listitem"><b>26+</b><span>years in enterprise architecture, from protocol stacks to AI</span></div>
     <div class="stat" role="listitem"><b>20+</b><span>media enterprises across APAC given architecture blueprints</span></div>
-    <div class="stat" role="listitem"><b>$100M+</b><span>aggregate revenue from products I helped architect</span></div>
-    <div class="stat" role="listitem"><b>30+</b><span>integration partners coordinated on one cloud transformation</span></div>
-    <div class="stat" role="listitem"><b>7</b><span>AI systems built end to end in 2026 — one a hackathon winner</span></div>
   </div>
-
-  <!-- What I bring -->
-  <!-- Summary for readers and answer engines -->
-  <section id="about">
-    <div class="eyebrow">About</div>
-    <h2>In brief</h2>
-    <div class="about">
-      <p><strong>Sachidananda Karkala is an enterprise AI platform architect based in Singapore.</strong> He has more than 26 years of experience in enterprise architecture across media, telecom and cloud. Since 2022 he has been an Enterprise Architect in the Advanced Technology Group at Akamai Technologies.</p>
-      <p>He designs governed AI platforms — shared inference, multi-agent systems, measurable knowledge and agent identity — and builds them end to end. In 2026 he built seven AI systems. One of them, VeriClaims AI, won the SuperAI 2026 NEXT Hackathon.</p>
-    </div>
-    <p class="updated">Last updated <time datetime="2026-11-25">25 November 2026</time></p>
-  </section>
-
-  <section id="bring">
-    <div class="eyebrow">What I bring</div>
-    <h2>Strategy, blueprint and working code — from one person.</h2>
-    <div class="grid3">
-      <div class="card">
-        <span class="num">01</span>
-        <h3>Enterprise blueprints at scale</h3>
-        <p>Architecture for media and telecom enterprises across APAC, Japan and beyond — cloud migrations, video platforms, OSS/BSS integration and large live-event readiness, agreed with C-suite stakeholders and delivered with many partners.</p>
-      </div>
-      <div class="card">
-        <span class="num">02</span>
-        <h3>Governed AI platforms</h3>
-        <p>Shared inference, multi-agent systems, knowledge you can measure, and per-tool identity — designed so that people stay in control, every decision is auditable, and cost is attributed.</p>
-      </div>
-      <div class="card">
-        <span class="num">03</span>
-        <h3>A builder's credibility</h3>
-        <p>I started as a protocol engineer and still write the code. In 2026 alone I built seven AI systems end to end, in TypeScript, Python and Rust, on AWS, Google Cloud and Vercel.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Problems -->
-  <section id="problems">
-    <div class="eyebrow">The problems I work on</div>
-    <h2>When an organisation says…</h2>
-    <div class="grid3">
-      <div class="card problem">
-        <q>Every team runs its own AI pilot, its own GPUs, its own security posture.</q>
-        <p>One governed inference platform — identity at the edge, an AI firewall, cost attributed per user.</p>
-        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/shared-inference-platform.md">Shared Inference Platform →</a></div>
-      </div>
-      <div class="card problem">
-        <q>Our agents can act now. Nobody can say what they are allowed to do.</q>
-        <p>Per-tool access control, a guardian over every agent loop, and an audit trail for every decision.</p>
-        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/anvaya.md">Anvaya →</a></div>
-      </div>
-      <div class="card problem">
-        <q>The AI sounds right, but we can't trust it.</q>
-        <p>Knowledge that scores its own quality, cited answers, and deterministic checks under every model call.</p>
-        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md">VeriClaims AI →</a></div>
-      </div>
-      <div class="card problem">
-        <q>AI should support our people's judgement, not replace it.</q>
-        <p>AI that is advisory by privilege boundary — it cannot write the final decision, by design.</p>
-        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/hackathon-judging.md">Hackathon Judging Platform →</a></div>
-      </div>
-      <div class="card problem">
-        <q>We serve many customers on one platform, and it has outgrown its database.</q>
-        <p>Multi-tenant isolation with server-side roles, and live migrations without a big-bang cutover.</p>
-        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/triberoots.md">TribeRoots →</a></div>
-      </div>
-      <div class="card problem">
-        <q>Our legacy video and back-office systems can't move at the speed of the business.</q>
-        <p>Phased, cloud-native transformation blueprints that bring dozens of vendors along — without stopping the service.</p>
-        <div class="see"><a href="#experience">Experience →</a></div>
-      </div>
-    </div>
-  </section>
 
   <!-- Selected work -->
   <section id="work">
     <div class="eyebrow">Selected work · 2026</div>
     <h2>Built and shipped</h2>
-    <p class="intro">Working systems, not slideware. Each links to a full case study with its architecture diagram.</p>
+    <p class="intro">Working systems, not slideware. Watch the demos, try the live apps, or read the full case study with its architecture diagram. The repositories are private; code walkthroughs are available on request.</p>
     <div class="work">
 
       <article class="card case">
@@ -670,6 +747,10 @@
           <div class="tagline">Agentic AI · Tamper-evidence · Multi-tenant API</div>
           <h3>VeriClaims AI</h3>
           <p class="summary">An agent swarm decides returns, insurance cover and claims on evidence instead of trust.</p>
+          <button class="video" type="button" data-video="mnKomTiBa6I" data-embed="false" aria-label="Play the VeriClaims AI demo video">
+            <img src="assets/vericlaims-poster.jpg" alt="" loading="lazy" width="480" height="360">
+            <span class="play"><span>Watch the demo</span></span>
+          </button>
           <ul>
             <li>Video is sealed on the device with a hash chain and a signature; integrity is always a cryptographic verdict, never an LLM's opinion.</li>
             <li>A deterministic floor: if the agent skips a step, code fills it, so the agentic result is never worse than the rule-based one.</li>
@@ -684,10 +765,9 @@
           <div class="pills"><span class="pill">Claude vision</span><span class="pill">AWS Bedrock AgentCore</span><span class="pill">Vercel Workflows</span><span class="pill">DynamoDB</span></div>
         </div>
         <dl class="meta">
-          <dt>Role</dt><dd>Architect and sole builder</dd>
           <dt>Award</dt><dd>Winner, SuperAI 2026 NEXT Hackathon</dd>
-          <dt>Status</dt><dd>Live</dd>
-          <dt>Links</dt><dd class="links"><a href="https://lnkd.in/p/gCCipJW7">Award announcement</a><a href="https://vericlaims.vercel.app">Live app</a><a href="https://youtu.be/UMt70Mh64fQ">Demo video</a><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md">Case study</a></dd>
+          <dt>Status</dt><dd>Demo video · case study</dd>
+          <dt>Links</dt><dd class="links"><a href="https://lnkd.in/p/gCCipJW7">Award announcement</a><a href="https://youtu.be/mnKomTiBa6I">Watch on YouTube</a><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md">Case study</a></dd>
         </dl>
       </article>
 
@@ -696,6 +776,10 @@
           <div class="tagline">Governed multi-agent · Human approval · Privacy by design</div>
           <h3>Anvaya</h3>
           <p class="summary">An AI companion that helps families find what a loved one left behind — and hands it over safely.</p>
+          <button class="video" type="button" data-video="jXuHT3K4yTs" aria-label="Play the Anvaya demo video">
+            <img src="https://i.ytimg.com/vi/jXuHT3K4yTs/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+            <span class="play"><span>Watch the demo</span></span>
+          </button>
           <ul>
             <li>Fifteen agents run inside budgets behind one gateway; a guardian can check, steer, pause or block every loop.</li>
             <li>Nothing is kept without the owner's say, and nothing is released without two independent reviewers.</li>
@@ -712,7 +796,72 @@
         <dl class="meta">
           <dt>Context</dt><dd>AI Builder Cup 2026 · BFSI track</dd>
           <dt>Status</dt><dd>Live demo</dd>
-          <dt>Links</dt><dd class="links"><a href="https://anvaya-saathi.web.app">Try the app</a><a href="https://anvaya-admin.web.app">Admin portal</a><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/anvaya.md">Case study</a></dd>
+          <dt>Links</dt><dd class="links"><a href="https://anvaya-saathi.web.app">Try the app</a><a href="https://anvaya-admin.web.app">Admin portal</a><a href="https://youtu.be/jXuHT3K4yTs">Watch on YouTube</a><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/anvaya.md">Case study</a></dd>
+        </dl>
+      </article>
+
+      <article class="card case">
+        <div>
+          <div class="tagline">Household digital twin · Privacy by design · Contract-first</div>
+          <h3>Usra</h3>
+          <p class="summary">Privacy-first AI that helps a whole family find balance — no cameras, no recordings, no individual scores.</p>
+          <button class="video" type="button" data-video="TpLaenci0r4" aria-label="Play the Usra demo video">
+            <img src="https://i.ytimg.com/vi/TpLaenci0r4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+            <span class="play"><span>Watch the demo</span></span>
+          </button>
+          <ul>
+            <li>Every AI suggestion passes fixed rules, then an AI reviewer, then people; each check can only be stricter than the last.</li>
+            <li>Every interface between modules is a versioned, tested contract.</li>
+          </ul>
+          <div class="pills"><span class="pill">Claude</span><span class="pill">Vercel Workflow</span><span class="pill">Neon Postgres</span><span class="pill">JSON Schema</span></div>
+        </div>
+        <dl class="meta">
+          <dt>Context</dt><dd>Future Health Digital Innovation Challenge 2026</dd>
+          <dt>Status</dt><dd>Prototype</dd>
+          <dt>Links</dt><dd class="links"><a href="https://youtu.be/TpLaenci0r4">Watch on YouTube</a><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/usra.md">Case study</a></dd>
+        </dl>
+      </article>
+
+      <article class="card case">
+        <div>
+          <div class="tagline">Identity &amp; trust · Database-enforced rules · Serverless AWS</div>
+          <h3>Vouch</h3>
+          <p class="summary">A professional network where standing comes only from work records that other people signed.</p>
+          <a class="thumb" href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vouch.md" aria-label="Vouch architecture diagram — open the case study"><img src="images/shipped-vouch.png" alt="Vouch architecture diagram" loading="lazy"></a>
+          <ul>
+            <li>Self-endorsement is impossible at the schema level, and history cannot be rewritten — the rules live in Postgres, not in application code.</li>
+            <li>Specification-first testing found 21 defects before users did; one profile query went from 531 ms to 1.2 ms.</li>
+          </ul>
+          <details>
+            <summary>More detail</summary>
+            <ul>
+              <li>Ed25519-signed records that anyone can verify without calling the service again.</li>
+              <li>A ~2 MB Rust API on Lambda, a database that scales to zero, and no NAT gateway — designed around an idle bill near zero.</li>
+            </ul>
+          </details>
+          <div class="pills"><span class="pill">Rust</span><span class="pill">PostgreSQL</span><span class="pill">AWS Lambda</span><span class="pill">Aurora Serverless v2</span></div>
+        </div>
+        <dl class="meta">
+          <dt>Status</dt><dd>Invitation only</dd>
+          <dt>Links</dt><dd class="links"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vouch.md">Case study</a></dd>
+        </dl>
+      </article>
+
+      <article class="card case">
+        <div>
+          <div class="tagline">Governed AI evaluation · Human-in-the-loop · Live event</div>
+          <h3>Hackathon Judging Platform</h3>
+          <p class="summary">The organiser and judging platform for an overnight public hackathon: 32 teams, 116 builders, 10 judges.</p>
+          <a class="thumb" href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/hackathon-judging.md" aria-label="Hackathon Judging Platform architecture diagram — open the case study"><img src="images/shipped-hackathon-judging.png" alt="Hackathon Judging Platform architecture diagram" loading="lazy"></a>
+          <ul>
+            <li>Claude produced an evidence-backed read of each submission but held no permission to write a score — and abstained where it could not see the evidence.</li>
+            <li>Repository content treated as untrusted input; participant code was never run.</li>
+          </ul>
+          <div class="pills"><span class="pill">Next.js</span><span class="pill">Claude</span><span class="pill">Neon Postgres</span><span class="pill">Vercel Workflow</span></div>
+        </div>
+        <dl class="meta">
+          <dt>Status</dt><dd>Ran live · event concluded</dd>
+          <dt>Links</dt><dd class="links"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/hackathon-judging.md">Case study</a></dd>
         </dl>
       </article>
 
@@ -721,6 +870,7 @@
           <div class="tagline">Agentic media · Multilingual · Human override</div>
           <h3>InsideEdge</h3>
           <p class="summary">An always-on lobby TV channel for a company with 60+ offices, composed live by a crew of AI agents in each office's own language.</p>
+          <a class="thumb" href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/insidedge.md" aria-label="InsideEdge architecture diagram — open the case study"><img src="images/shipped-insidedge.png" alt="InsideEdge architecture diagram" loading="lazy"></a>
           <ul>
             <li>Reporters pitch, an Editor per office plans the rundown, a Producer writes native-language copy, and a Gatekeeper approves every segment.</li>
             <li>Employee posts go on air in under 90 seconds; a person can override or kill any segment in seconds.</li>
@@ -743,51 +893,10 @@
 
       <article class="card case">
         <div>
-          <div class="tagline">Identity & trust · Database-enforced rules · Serverless AWS</div>
-          <h3>Vouch</h3>
-          <p class="summary">A professional network where standing comes only from work records that other people signed.</p>
-          <ul>
-            <li>Self-endorsement is impossible at the schema level, and history cannot be rewritten — the rules live in Postgres, not in application code.</li>
-            <li>Specification-first testing found 21 defects before users did; one profile query went from 531 ms to 1.2 ms.</li>
-          </ul>
-          <details>
-            <summary>More detail</summary>
-            <ul>
-              <li>Ed25519-signed records that anyone can verify without calling the service again.</li>
-              <li>A ~2 MB Rust API on Lambda, a database that scales to zero, and no NAT gateway — designed around an idle bill near zero.</li>
-            </ul>
-          </details>
-          <div class="pills"><span class="pill">Rust</span><span class="pill">PostgreSQL</span><span class="pill">AWS Lambda</span><span class="pill">Aurora Serverless v2</span></div>
-        </div>
-        <dl class="meta">
-          <dt>Role</dt><dd>Architect and builder</dd>
-          <dt>Status</dt><dd>Invitation only</dd>
-          <dt>Links</dt><dd class="links"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vouch.md">Case study</a></dd>
-        </dl>
-      </article>
-
-      <article class="card case">
-        <div>
-          <div class="tagline">Governed AI evaluation · Human-in-the-loop · Live event</div>
-          <h3>Hackathon Judging Platform</h3>
-          <p class="summary">The organiser and judging platform for an overnight public hackathon: 32 teams, 116 builders, 10 judges.</p>
-          <ul>
-            <li>Claude produced an evidence-backed read of each submission but held no permission to write a score — and abstained where it could not see the evidence.</li>
-            <li>Repository content treated as untrusted input; participant code was never run.</li>
-          </ul>
-          <div class="pills"><span class="pill">Next.js</span><span class="pill">Claude</span><span class="pill">Neon Postgres</span><span class="pill">Vercel Workflow</span></div>
-        </div>
-        <dl class="meta">
-          <dt>Status</dt><dd>Ran live · event concluded</dd>
-          <dt>Links</dt><dd class="links"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/hackathon-judging.md">Case study</a></dd>
-        </dl>
-      </article>
-
-      <article class="card case">
-        <div>
           <div class="tagline">Multi-tenant platform · Server-side RBAC · Live migration</div>
           <h3>TribeRoots</h3>
           <p class="summary">One platform that runs many private communities, with three tiers of administration enforced on the server.</p>
+          <a class="thumb" href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/triberoots.md" aria-label="TribeRoots architecture diagram — open the case study"><img src="images/shipped-triberoots.png" alt="TribeRoots architecture diagram" loading="lazy"></a>
           <ul>
             <li>Migrated live from Firestore to Postgres one entity at a time, with the app green throughout.</li>
             <li>Payments on an idempotent ledger with HMAC-signed tickets verified at the door.</li>
@@ -800,32 +909,99 @@
         </dl>
       </article>
 
-      <article class="card case">
-        <div>
-          <div class="tagline">Household digital twin · Privacy by design · Contract-first</div>
-          <h3>Usra</h3>
-          <p class="summary">Privacy-first AI that helps a whole family find balance — no cameras, no recordings, no individual scores.</p>
-          <ul>
-            <li>Every AI suggestion passes fixed rules, then an AI reviewer, then people; each check can only be stricter than the last.</li>
-            <li>Every interface between modules is a versioned, tested contract.</li>
-          </ul>
-          <div class="pills"><span class="pill">Claude</span><span class="pill">Vercel Workflow</span><span class="pill">Neon Postgres</span><span class="pill">JSON Schema</span></div>
-        </div>
-        <dl class="meta">
-          <dt>Context</dt><dd>Future Health Digital Innovation Challenge 2026</dd>
-          <dt>Status</dt><dd>Prototype</dd>
-          <dt>Links</dt><dd class="links"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/usra.md">Case study</a></dd>
-        </dl>
-      </article>
+    </div>
+  </section>
 
+  <!-- Writing -->
+  <section id="writing" class="band">
+    <div class="eyebrow">Writing</div>
+    <h2>Notes from production AI</h2>
+    <p class="intro">Technical articles on what breaks when AI meets real enterprise systems — retrieval, ingestion, and agents that write software.</p>
+    <!-- To add a post: copy one <a class="card post"> block below and change its link, source, title, summary and metric. Newest first. -->
+    <div class="grid2">
+      <a class="card post" href="https://www.akamai.com/blog/ai/2026/oct/sentence-forgets-preserving-context-document-ingestion">
+        <span class="src">Akamai blog · 15 Oct 2026</span>
+        <h3>What a Sentence Forgets: Preserving Context in Document Ingestion</h3>
+        <p>Naive chunking strips headings, referents and citations before text ever reaches a RAG system. Five production ingestion faults, and the parse-time fixes for each.</p>
+        <span><span class="metric">Fragment rate: 43% → 1%</span></span>
+        <span class="more">Read the article →</span>
+      </a>
+      <a class="card post" href="https://www.akamai.com/blog/ai/2026/oct/vector-search-cant-tell-yes-from-no">
+        <span class="src">Akamai blog · 6 Oct 2026</span>
+        <h3>Vector Search Can't Tell “Yes” from “No”</h3>
+        <p>Embedding similarity scores contradictory sentences almost as high as paraphrases — so RAG returns conflicting answers. What to put alongside vector search.</p>
+        <span><span class="metric">Contradiction 0.84 vs paraphrase 0.86</span></span>
+        <span class="more">Read the article →</span>
+      </a>
+      <a class="card post" href="https://sachikarkala.substack.com/p/autonomous-software-development-factory">
+        <span class="src">Substack · 19 Mar 2026</span>
+        <h3>Autonomous Software Development Factory</h3>
+        <p>A design for an AI software factory: specialised agents across the SDLC under a governing kernel, with a control plane for policy and approval gates, and a data plane for execution.</p>
+        <span><span class="metric">Dual-plane agent design</span></span>
+        <span class="more">Read the article →</span>
+      </a>
+      <a class="card post" href="https://sachikarkala.substack.com/p/co-pilot-not-autopilot-architecting">
+        <span class="src">Substack · 27 Feb 2026</span>
+        <h3>Co-pilot, Not Autopilot (Yet): Architecting Resilient Systems with AI Agents</h3>
+        <p>Why AI coding agents need a governed, phased runbook — requirements, architecture, infrastructure, operations — with the mistakes agents made on a real log-analytics build.</p>
+        <span><span class="metric">800B logs/month proof of concept</span></span>
+        <span class="more">Read the article →</span>
+      </a>
+    </div>
+    <div class="cta" style="margin-top:22px"><a class="btn" href="https://sachikarkala.substack.com">Subscribe on Substack</a></div>
+  </section>
+
+  <!-- About: summary for readers and answer engines, plus what I bring -->
+  <section id="about">
+    <div class="eyebrow">About</div>
+    <h2>Strategy, blueprint and working code — from one person</h2>
+    <div class="about">
+      <div class="about-text">
+        <p><strong>Sachidananda Karkala is an enterprise AI platform architect based in Singapore.</strong> He has more than 26 years of experience in enterprise architecture across media, telecom and cloud. Since 2022 he has been an Enterprise Architect in the Advanced Technology Group at Akamai Technologies.</p>
+        <p>He designs governed AI platforms — shared inference, multi-agent systems, measurable knowledge and agent identity — and builds them end to end. In 2026 he built seven AI systems. One of them, VeriClaims AI, won the SuperAI 2026 NEXT Hackathon.</p>
+        <p class="updated">Last updated <time datetime="2026-11-29">29 November 2026</time></p>
+      </div>
+      <ul class="bring">
+        <li><b>A builder's credibility</b><span>Started as a protocol engineer and still writes the code — TypeScript, Python and Rust, on AWS, Google Cloud and Vercel.</span></li>
+        <li><b>Enterprise blueprints at scale</b><span>Cloud migrations, video platforms, OSS/BSS integration and large live events — agreed with C-suite stakeholders, delivered with many partners.</span></li>
+        <li><b>Governed AI platforms</b><span>Shared inference, multi-agent systems, measurable knowledge and per-tool identity — people stay in control, and every decision is auditable.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Problems -->
+  <section id="problems">
+    <div class="eyebrow">The problems I work on</div>
+    <h2>When an organisation says…</h2>
+    <div class="grid2">
+      <div class="card problem">
+        <q>Every team runs its own AI pilot, its own GPUs, its own security posture.</q>
+        <p>One governed inference platform — identity at the edge, an AI firewall, cost attributed per user.</p>
+        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/shared-inference-platform.md">Shared Inference Platform →</a></div>
+      </div>
+      <div class="card problem">
+        <q>Our agents can act now. Nobody can say what they are allowed to do.</q>
+        <p>Per-tool access control, a guardian over every agent loop, and an audit trail for every decision.</p>
+        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/anvaya.md">Anvaya →</a></div>
+      </div>
+      <div class="card problem">
+        <q>The AI sounds right, but we can't trust it.</q>
+        <p>Knowledge that scores its own quality, cited answers, and deterministic checks under every model call.</p>
+        <div class="see"><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md">VeriClaims AI →</a></div>
+      </div>
+      <div class="card problem">
+        <q>Our legacy video and back-office systems can't move at the speed of the business.</q>
+        <p>Phased, cloud-native transformation blueprints that bring dozens of vendors along — without stopping the service.</p>
+        <div class="see"><a href="#experience">Experience →</a></div>
+      </div>
     </div>
   </section>
 
   <!-- Reference architectures -->
   <section id="architectures">
-    <div class="eyebrow">Reference architectures</div>
-    <h2>Patterns for AI at enterprise scale</h2>
-    <p class="intro">How the pieces compose: one substrate, several product lines, and a single identity layer across every tier.</p>
+    <div class="eyebrow">Reference designs</div>
+    <h2>Proposed patterns for AI at enterprise scale</h2>
+    <p class="intro">Design proposals, not descriptions of delivered client systems: how shared inference, agents, knowledge and identity could compose on one substrate.</p>
     <div class="grid3 arch">
       <a class="card" href="https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/research-agent-platform.md"><h3>Research-Agent Platform</h3><p>A customer brief becomes a cited, reviewed deliverable — the analyst becomes the editor.</p></a>
       <a class="card" href="https://github.com/sachiachar/sachidananda-karkala/blob/main/architectures/shared-inference-platform.md"><h3>Shared Inference Platform</h3><p>One governed, cost-attributed endpoint instead of per-team GPU sprawl.</p></a>
@@ -851,6 +1027,7 @@
           <li>Advised 20+ strategic media and retail customers across APAC on performance, security and scale.</li>
           <li>Architected and optimised delivery for large-scale sporting events and music festivals across Asia-Pacific and Japan.</li>
           <li>Advisory and knowledge sharing for account teams on emerging technology.</li>
+          <li>Author of technical AI articles on the Akamai blog, on RAG document ingestion and the limits of vector search.</li>
         </ul>
       </div>
 
@@ -868,6 +1045,8 @@
         </ul>
       </div>
 
+      <details class="older">
+        <summary>Earlier career, 2000–2013: Huawei and Axes Technologies</summary>
       <div class="job">
         <div class="when">Jun 2002 – Feb 2013</div>
         <h3>Huawei Technologies India</h3>
@@ -892,6 +1071,7 @@
           <li>Represented the company at the worldwide MGCP interoperability event in California, 2001.</li>
         </ul>
       </div>
+      </details>
 
     </div>
   </section>
@@ -916,7 +1096,7 @@
     <h2>Toolbox</h2>
     <dl class="skills">
       <dt>AI &amp; agents</dt>
-      <dd><div class="pills"><span class="pill">Generative AI strategy</span><span class="pill">Multi-agent systems</span><span class="pill">Claude</span><span class="pill">Gemini</span><span class="pill">AWS Bedrock</span><span class="pill">Evaluation design</span><span class="pill">Deep neural networks</span><span class="pill">TensorFlow / Keras</span></div></dd>
+      <dd><div class="pills"><span class="pill">Generative AI strategy</span><span class="pill">Multi-agent orchestration</span><span class="pill">RAG &amp; document ingestion</span><span class="pill">Vector &amp; hybrid search</span><span class="pill">LLM evaluation</span><span class="pill">Guardrails &amp; prompt-injection defence</span><span class="pill">Structured output</span><span class="pill">Claude</span><span class="pill">Gemini</span><span class="pill">AWS Bedrock</span><span class="pill">TensorFlow / Keras</span></div></dd>
       <dt>Platform &amp; cloud</dt>
       <dd><div class="pills"><span class="pill">AWS</span><span class="pill">Google Cloud</span><span class="pill">Vercel</span><span class="pill">Kubernetes</span><span class="pill">GitOps / Argo CD</span><span class="pill">Multi-cloud architecture</span><span class="pill">Serverless</span></div></dd>
       <dt>Media &amp; delivery</dt>
@@ -993,12 +1173,16 @@
         <summary><h3>What is Anvaya?</h3></summary>
         <p>Anvaya is a governed multi-agent AI companion built by Sachidananda Karkala for the AI Builder Cup 2026. It helps families record accounts, nominees and wishes, and hands them over safely. Fifteen agents run behind one gateway, and two human reviewers approve every release.</p>
       </details>
+      <details class="faq" id="faq-writing">
+        <summary><h3>What has Sachidananda Karkala written about AI?</h3></summary>
+        <p>Sachidananda Karkala writes technical articles on the Akamai blog about production AI. Topics include preserving context in document ingestion for RAG, which cut a fragment rate from 43% to 1%, and why vector search cannot tell contradictions from paraphrases.</p>
+      </details>
       <details class="faq" id="faq-contact">
         <summary><h3>How can I contact Sachidananda Karkala?</h3></summary>
         <p>You can contact Sachidananda Karkala by email at sachi.achar@gmail.com. He welcomes conversations about enterprise AI platforms, governed AI agents and large-scale architecture. His project write-ups and architecture diagrams are on GitHub at github.com/sachiachar/sachidananda-karkala.</p>
       </details>
     </div>
-    <p class="updated">Last updated <time datetime="2026-11-25">25 November 2026</time></p>
+    <p class="updated">Last updated <time datetime="2026-11-29">29 November 2026</time></p>
   </section>
 
   <!-- Contact -->
@@ -1014,7 +1198,7 @@
     </div>
   </div>
 
-  <footer>© Sachidananda Karkala · Singapore · Last updated <time datetime="2026-11-25">25 November 2026</time> · <a href="llms.txt">llms.txt</a></footer>
+  <footer>© Sachidananda Karkala · Singapore · Last updated <time datetime="2026-11-29">29 November 2026</time> · <a href="llms.txt">llms.txt</a></footer>
 </main>
 
 <script>
@@ -1028,6 +1212,22 @@
     }
     toast.classList.add("show");
     setTimeout(() => toast.classList.remove("show"), 2000);
+  });
+
+  document.querySelectorAll(".video").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.video;
+      if (btn.dataset.embed === "false") { window.open("https://youtu.be/" + id, "_blank", "noopener"); return; }
+      const f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+      f.title = btn.getAttribute("aria-label").replace("Play the ", "");
+      f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+      f.allowFullscreen = true;
+      const box = document.createElement("div");
+      box.className = "video";
+      box.appendChild(f);
+      btn.replaceWith(box);
+    });
   });
 </script>
 </body>

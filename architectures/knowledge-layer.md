@@ -1,10 +1,12 @@
-[← Back to portfolio](../README.md) · Reference Architectures
+[← Back to portfolio](../README.md) · Reference Designs
 
 # Enterprise Knowledge Layer with Measurable Quality
 
 **Knowledge Graph · Trust · RBAC**
 
-Reference architecture for a temporal knowledge graph over enterprise content — product documentation, customer engagement history, analytical findings — that scores its own knowledge quality.
+> **Status: proposed reference design.** A design pattern, not a description of a delivered client system.
+
+Proposed reference design for a temporal knowledge graph over enterprise content — product documentation, customer engagement history, analytical findings — that scores its own knowledge quality.
 
 ## The Enterprise Problem
 RAG over an enterprise corpus produces fluent answers that no one can trust. There is no signal for "is this graph good enough to use for this customer, this topic, this question?"

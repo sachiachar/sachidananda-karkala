@@ -1,10 +1,12 @@
-[← Back to portfolio](../README.md) · Reference Architectures
+[← Back to portfolio](../README.md) · Reference Designs
 
 # Autonomous Research-Agent Platform
 
 **Multi-agent · Governance · GitOps**
 
-Reference architecture for a governed multi-agent platform that takes a customer brief end-to-end — research, analysis, stakeholder-perspective review, and presentation-ready output.
+> **Status: proposed reference design.** A design pattern, not a description of a delivered client system.
+
+Proposed reference design for a governed multi-agent platform that takes a customer brief end-to-end — research, analysis, stakeholder-perspective review, and presentation-ready output.
 
 ## The Enterprise Problem
 Consulting and customer-success teams spend disproportionate effort preparing structured reviews — the analysis is repetitive but the stakes are high, the data is scattered, and quality varies wildly between analysts.

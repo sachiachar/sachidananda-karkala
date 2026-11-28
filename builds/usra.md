@@ -4,6 +4,8 @@
 
 **Household Digital Twin · Privacy by Design · Contract-First · Prototype**
 
+▶ **[Watch the demo video](https://youtu.be/TpLaenci0r4)**
+
 A digital twin of the household for family wellbeing. It senses through devices the home already has, shows how the whole family is doing as one living picture with no individual scores, and suggests small, well-timed steps back to balance. Entry to the Future Health Digital Innovation Challenge 2026.
 
 ## The Problem

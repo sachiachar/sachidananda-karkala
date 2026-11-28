@@ -1,12 +1,12 @@
 # Sachidananda Karkala
 
-**Enterprise AI Platform Architect** — I design the platforms organisations run AI on, and then I build them.
+**Hands-on AI engineering lead & architect** — I build production AI systems, and the platforms they run on. Live site: **[sachikarkala.online](https://sachikarkala.online)**
 
 Governed, auditable, cost-aware AI: shared inference, autonomous multi-agent systems, knowledge you can measure, and the identity layer that holds it all together.
 
 | 7 | 7 | 3 | 3 |
 |:---:|:---:|:---:|:---:|
-| **systems built in 2026** | **enterprise reference architectures** | **clouds in production** — AWS · Google Cloud · Vercel | **languages** — TypeScript · Python · Rust |
+| **systems built in 2026** | **proposed reference designs** | **clouds in production** — AWS · Google Cloud · Vercel | **languages** — TypeScript · Python · Rust |
 
 ---
 
@@ -31,11 +31,11 @@ Working systems, not slideware — from live products to deployed platforms and 
 🏆 **Winner, [SuperAI 2026 NEXT Hackathon](https://lnkd.in/p/gCCipJW7)**
 
 An agent swarm decides returns, insurance cover and claims on evidence instead of trust. Video is sealed on the device with a hash chain and signature; integrity is always a cryptographic verdict, never an LLM's opinion. A second swarm researches new fraud tactics every night.
-`Claude vision` `AWS Bedrock AgentCore` `Vercel Workflows` `DynamoDB` · **[Live app](https://vericlaims.vercel.app)** · **[Demo video](https://youtu.be/UMt70Mh64fQ)**
+`Claude vision` `AWS Bedrock AgentCore` `Vercel Workflows` `DynamoDB` · **[Demo video](https://youtu.be/mnKomTiBa6I)**
 
 ### [Anvaya](builds/anvaya.md) — a governed multi-agent system for family finances
 An AI companion that helps families find what a loved one left behind. Fifteen agents run inside budgets behind one gateway; a guardian watches every loop; nothing is released without two human reviewers. 803 automated tests, and 7 of 7 forged certificates caught on the evaluation set.
-`Gemini` `Google ADK` `Cloud Run` `Cloud KMS` · **[Try the app](https://anvaya-saathi.web.app)** · **[Admin portal](https://anvaya-admin.web.app)**
+`Gemini` `Google ADK` `Cloud Run` `Cloud KMS` · **[Try the app](https://anvaya-saathi.web.app)** · **[Admin portal](https://anvaya-admin.web.app)** · **[Demo video](https://youtu.be/jXuHT3K4yTs)**
 
 ### [Vouch](builds/vouch.md) — trust enforced by the database, not the code
 A professional network where standing comes only from records other people signed. Self-endorsement is impossible at the schema level, and history cannot be rewritten. Specification-first testing found 21 defects before users did; one query went from 531 ms to 1.2 ms.
@@ -51,11 +51,26 @@ A multi-tenant community platform with three tiers of administration enforced on
 
 ### [Usra](builds/usra.md) — privacy-first AI for the whole household
 A digital twin that helps a family find balance — with no cameras, no recordings and no individual scores. Every AI suggestion passes fixed rules, an AI reviewer, then people, and each check can only be stricter than the last.
-`Claude` `Vercel Workflow` `Neon Postgres` `JSON Schema contracts` · Prototype
+`Claude` `Vercel Workflow` `Neon Postgres` `JSON Schema contracts` · Prototype · **[Demo video](https://youtu.be/TpLaenci0r4)**
 
 ### [InsideEdge](builds/insidedge.md) — an AI-authored TV channel for every office
 An always-on lobby channel for a company with 60+ offices, composed live by a crew of agents — reporters, an editor per office, a producer and a gatekeeper — in each office's own language. Employee posts go on air in under 90 seconds; hard rules run in code, the safety check runs in parallel with rendering, and a person can override or kill any segment in seconds.
 `Claude structured output` `FastAPI` `VideoDB` `hls.js` · Hackathon MVP
+
+---
+
+## Writing
+
+Notes from production AI — what breaks when AI meets real enterprise systems.
+
+| Article | Where |
+|---|---|
+| [What a Sentence Forgets: Preserving Context in Document Ingestion](https://www.akamai.com/blog/ai/2026/oct/sentence-forgets-preserving-context-document-ingestion) — fragment rate cut from 43% to 1% | Akamai blog · Oct 2026 |
+| [Vector Search Can't Tell "Yes" from "No"](https://www.akamai.com/blog/ai/2026/oct/vector-search-cant-tell-yes-from-no) | Akamai blog · Oct 2026 |
+| [Autonomous Software Development Factory](https://sachikarkala.substack.com/p/autonomous-software-development-factory) | Substack · Mar 2026 |
+| [Co-pilot, Not Autopilot (Yet): Architecting Resilient Systems with AI Agents](https://sachikarkala.substack.com/p/co-pilot-not-autopilot-architecting) | Substack · Feb 2026 |
+
+More on [Substack](https://sachikarkala.substack.com).
 
 ---
 
@@ -72,7 +87,9 @@ Six principles run through every system above.
 
 ---
 
-## Reference Architectures
+## Reference Designs
+
+*Proposed designs for AI at enterprise scale — patterns, not descriptions of delivered client systems.*
 
 How the pieces compose at enterprise scale: one substrate, three product lines, and a single identity layer across every tier.
 

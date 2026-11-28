@@ -4,6 +4,8 @@
 
 **Governed Multi-Agent · Human Approval · Privacy by Design**
 
+▶ **[Watch the demo video](https://youtu.be/jXuHT3K4yTs)** · [Try the app](https://anvaya-saathi.web.app) · [Admin portal](https://anvaya-admin.web.app)
+
 An AI companion, Saathi, that helps people record their accounts, nominees, wishes and stories — and hands them over safely to the person they chose. Built for the AI Builder Cup 2026 (BFSI track) on Gemini and Google Cloud.
 
 ## The Problem
