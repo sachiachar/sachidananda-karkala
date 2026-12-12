@@ -4,7 +4,7 @@
 
 Governed, auditable, cost-aware AI: shared inference, autonomous multi-agent systems, knowledge you can measure, and the identity layer that holds it all together.
 
-| 7 | 7 | 3 | 3 |
+| 8 | 7 | 3 | 3 |
 |:---:|:---:|:---:|:---:|
 | **systems built in 2026** | **proposed reference designs** | **clouds in production** — AWS · Google Cloud · Vercel | **languages** — TypeScript · Python · Rust |
 
@@ -52,6 +52,10 @@ A multi-tenant community platform with three tiers of administration enforced on
 ### [Usra](builds/usra.md) — privacy-first AI for the whole household
 A digital twin that helps a family find balance — with no cameras, no recordings and no individual scores. Every AI suggestion passes fixed rules, an AI reviewer, then people, and each check can only be stricter than the last.
 `Claude` `Vercel Workflow` `Neon Postgres` `JSON Schema contracts` · Prototype · **[Demo video](https://youtu.be/TpLaenci0r4)**
+
+### [Plural](builds/plural.md) — an AI persona that networks for you, safely
+Your persona attends the events you can't make, holds six conversations at once, and brings back the people worth meeting. Code plans every step; a two-stage guardian — code rules, then Gemini Decision 1 — screens every line, and on the live voice call no blocked word is ever heard. A meeting needs two human yeses.
+`Gemini Live` `Gemini Decision 1` `FastAPI` `Cloud Run` · JustBuildLah Singapore, Dec 2026 · **[Demo video](https://youtu.be/qvPU-Giw9rY)**
 
 ### [InsideEdge](builds/insidedge.md) — an AI-authored TV channel for every office
 An always-on lobby channel for a company with 60+ offices, composed live by a crew of agents — reporters, an editor per office, a producer and a gatekeeper — in each office's own language. Employee posts go on air in under 90 seconds; hard rules run in code, the safety check runs in parallel with rendering, and a person can override or kill any segment in seconds.

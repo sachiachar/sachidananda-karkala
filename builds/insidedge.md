@@ -75,4 +75,4 @@ Two shows share the same machine with different charters — an internal daily r
 
 ---
 
-← [Usra](usra.md) · [Home](../README.md)
+← [Usra](usra.md) · [Home](../README.md) · [Plural](plural.md) →

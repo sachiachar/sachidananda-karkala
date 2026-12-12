@@ -1,0 +1,14 @@
+flowchart TB
+  subgraph talk["Your persona goes · six conversations at once"]
+    direction LR
+    goal["Who you hope to meet"] --> plan["Planner in code<br/>picks every step (DAG)"] --> six["6 conversations<br/>4 turns each · Gemini writes the lines"]
+  end
+  subgraph safe["Every line is checked"]
+    direction LR
+    rules["Code rules<br/>contacts · links · promises"] --> model{{"Gemini Decision 1<br/>safe? · remember? · fit?<br/>blocks at 0.8"}} --> mem[("Memory card<br/>exact quotes + source")]
+  end
+  subgraph meet["People decide"]
+    direction LR
+    rank["Best fits · score 0.6+<br/>Decision 1 picks the deciding line"] --> call["One-minute voice call<br/>each clause held until cleared"] --> yes{{"Two yeses<br/>then the calendar invite"}}
+  end
+  talk --> safe --> meet
