@@ -44,7 +44,7 @@
    "url": "https://sachikarkala.online/",
    "name": "Sachidananda Karkala · Enterprise AI Platform Architect",
    "dateCreated": "2026-11-25",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-19",
    "mainEntity": {
     "@id": "https://sachikarkala.online/#person"
    },
@@ -107,7 +107,8 @@
    "sameAs": [
     "https://github.com/sachiachar/sachidananda-karkala",
     "https://github.com/sachiachar",
-    "https://sachikarkala.substack.com"
+    "https://sachikarkala.substack.com",
+    "https://github.com/sachiachar/loopstrata"
    ]
   },
   {
@@ -255,6 +256,29 @@
        "thumbnailUrl": "https://i.ytimg.com/vi/qvPU-Giw9rY/hqdefault.jpg"
       }
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "SoftwareSourceCode",
+      "name": "Loopstrata",
+      "description": "Open-source platform to run any AI agent, from any vendor, securely on Kubernetes, with people keeping the decisions.",
+      "url": "https://loopstrata.org",
+      "codeRepository": "https://github.com/sachiachar/loopstrata",
+      "programmingLanguage": "Go",
+      "creator": {
+       "@id": "https://sachikarkala.online/#person"
+      },
+      "dateCreated": "2026",
+      "video": {
+       "@type": "VideoObject",
+       "name": "Loopstrata introduction",
+       "embedUrl": "https://www.youtube-nocookie.com/embed/sL0r6LuGa94",
+       "contentUrl": "https://youtu.be/sL0r6LuGa94",
+       "thumbnailUrl": "https://i.ytimg.com/vi/sL0r6LuGa94/hqdefault.jpg"
+      }
+     }
     }
    ]
   },
@@ -262,7 +286,7 @@
    "@type": "FAQPage",
    "@id": "https://sachikarkala.online/#faq",
    "datePublished": "2026-11-25",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-19",
    "mainEntity": [
     {
      "@type": "Question",
@@ -306,7 +330,7 @@
      "url": "https://sachikarkala.online/#faq-built-2026",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "In 2026, Sachidananda Karkala built eight AI systems end to end: VeriClaims AI, Anvaya, Usra, Plural, InsideEdge, Vouch, a hackathon judging platform and TribeRoots. They use Claude, Gemini, AWS, Google Cloud and Vercel, in TypeScript, Python and Rust."
+      "text": "In 2026, Sachidananda Karkala built nine AI systems: VeriClaims AI, the open-source agent platform Loopstrata, Anvaya, Usra, Plural, InsideEdge, Vouch, a judging platform and TribeRoots. They use Claude, Gemini, AWS, Google Cloud and Vercel, in TypeScript, Python and Rust."
      }
     },
     {
@@ -749,7 +773,7 @@
   <!-- Stats -->
   <div class="stats" role="list">
     <div class="stat" role="listitem"><b>1st</b><span>place, SuperAI 2026 NEXT Hackathon, with VeriClaims AI</span></div>
-    <div class="stat" role="listitem"><b>8</b><span>AI systems built end to end in 2026, four with demo videos</span></div>
+    <div class="stat" role="listitem"><b>9</b><span>AI systems built in 2026, one open source on GitHub</span></div>
     <div class="stat" role="listitem"><b>4</b><span>technical articles on production AI: RAG, vector search, AI agents</span></div>
     <div class="stat" role="listitem"><b>26+</b><span>years in enterprise architecture, from protocol stacks to AI</span></div>
     <div class="stat" role="listitem"><b>20+</b><span>media enterprises across APAC given architecture blueprints</span></div>
@@ -759,7 +783,7 @@
   <section id="work">
     <div class="eyebrow">Selected work · 2026</div>
     <h2>Built and shipped</h2>
-    <p class="intro">Working systems, not slideware. Watch the demos, try the live apps, or read the full case study with its architecture diagram. The repositories are private; code walkthroughs are available on request.</p>
+    <p class="intro">Working systems, not slideware. Watch the demos, try the live apps, or read the full case study with its architecture diagram. Loopstrata is open source on GitHub; the other repositories are private, and code walkthroughs are available on request.</p>
     <div class="work">
 
       <article class="card case">
@@ -791,6 +815,28 @@
           <dt>Links</dt><dd class="links"><a href="https://lnkd.in/p/gCCipJW7">Award announcement</a><a href="https://youtu.be/mnKomTiBa6I">Watch on YouTube</a><a href="https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/vericlaims.md">Case study</a></dd>
         </dl>
       </article>
+
+      <article class="card case">
+        <div>
+          <div class="tagline">Open source · Kubernetes · Agent platform</div>
+          <h3>Loopstrata</h3>
+          <p class="summary"><strong>Any agent. Any vendor. One platform.</strong> Every team picks its own agents and models; Loopstrata runs them all on Kubernetes, with people keeping the decisions.</p>
+          <button class="video" type="button" data-video="sL0r6LuGa94" aria-label="Play the Loopstrata introduction video">
+            <img src="https://i.ytimg.com/vi/sL0r6LuGa94/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+            <span class="play"><span>Watch the introduction</span></span>
+          </button>
+          <ul>
+            <li>Agents hold no keys or tokens: every call is checked outside the sandbox, with rights, budgets and masking at the gateway.</li>
+            <li>Customers, agents, rights and processes are files in git; a Go controller turns them into running agents.</li>
+          </ul>
+          <div class="pills"><span class="pill">Go</span><span class="pill">Kubernetes CRDs</span><span class="pill">Agent sandboxes</span><span class="pill">Open source</span></div>
+        </div>
+        <dl class="meta">
+          <dt>Status</dt><dd>Open design · first working code</dd>
+          <dt>Links</dt><dd class="links"><a href="https://loopstrata.org">loopstrata.org</a><a href="https://github.com/sachiachar/loopstrata">Code on GitHub</a><a href="https://youtu.be/sL0r6LuGa94">Watch on YouTube</a></dd>
+        </dl>
+      </article>
+
 
       <article class="card case">
         <div>
@@ -1009,8 +1055,8 @@
     <div class="about">
       <div class="about-text">
         <p><strong>Sachidananda Karkala is an enterprise AI platform architect based in Singapore.</strong> He has more than 26 years of experience in enterprise architecture across media, telecom and cloud. Since 2022 he has been an Enterprise Architect in the Advanced Technology Group at Akamai Technologies.</p>
-        <p>He designs governed AI platforms — shared inference, multi-agent systems, measurable knowledge and agent identity — and builds them end to end. In 2026 he built eight AI systems. One of them, VeriClaims AI, won the SuperAI 2026 NEXT Hackathon.</p>
-        <p class="updated">Last updated <time datetime="2026-12-12">12 December 2026</time></p>
+        <p>He designs governed AI platforms — shared inference, multi-agent systems, measurable knowledge and agent identity — and builds them end to end. In 2026 he built nine AI systems, including the open-source agent platform Loopstrata. One of them, VeriClaims AI, won the SuperAI 2026 NEXT Hackathon.</p>
+        <p class="updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
       </div>
       <ul class="bring">
         <li><b>A builder's credibility</b><span>Started as a protocol engineer and still writes the code — TypeScript, Python and Rust, on AWS, Google Cloud and Vercel.</span></li>
@@ -1198,7 +1244,7 @@
       </details>
       <details class="faq" id="faq-built-2026">
         <summary><h3>What AI systems has Sachidananda Karkala built?</h3></summary>
-        <p>In 2026, Sachidananda Karkala built eight AI systems end to end: VeriClaims AI, Anvaya, Usra, Plural, InsideEdge, Vouch, a hackathon judging platform and TribeRoots. They use Claude, Gemini, AWS, Google Cloud and Vercel, in TypeScript, Python and Rust.</p>
+        <p>In 2026, Sachidananda Karkala built nine AI systems: VeriClaims AI, the open-source agent platform Loopstrata, Anvaya, Usra, Plural, InsideEdge, Vouch, a judging platform and TribeRoots. They use Claude, Gemini, AWS, Google Cloud and Vercel, in TypeScript, Python and Rust.</p>
       </details>
       <details class="faq" id="faq-governed-ai">
         <summary><h3>How does Sachidananda Karkala approach governed AI?</h3></summary>
@@ -1233,7 +1279,7 @@
         <p>You can contact Sachidananda Karkala by email at sachi.achar@gmail.com. He welcomes conversations about enterprise AI platforms, governed AI agents and large-scale architecture. His project write-ups and architecture diagrams are on GitHub at github.com/sachiachar/sachidananda-karkala.</p>
       </details>
     </div>
-    <p class="updated">Last updated <time datetime="2026-12-12">12 December 2026</time></p>
+    <p class="updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   </section>
 
   <!-- Contact -->
@@ -1249,7 +1295,7 @@
     </div>
   </div>
 
-  <footer>© Sachidananda Karkala · Singapore · Last updated <time datetime="2026-12-12">12 December 2026</time> · <a href="llms.txt">llms.txt</a></footer>
+  <footer>© Sachidananda Karkala · Singapore · Last updated <time datetime="2026-12-19">19 December 2026</time> · <a href="llms.txt">llms.txt</a></footer>
 </main>
 
 <script>

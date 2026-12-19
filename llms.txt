@@ -2,7 +2,7 @@
 
 > Sachidananda Karkala is an enterprise AI platform architect based in Singapore, with more than 26 years of experience in enterprise architecture across media, telecom and cloud. He designs governed AI platforms and builds them end to end. His VeriClaims AI won the SuperAI 2026 NEXT Hackathon.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-19
 Website: https://sachikarkala.online/
 Contact: sachi.achar@gmail.com
 Portfolio source and case studies: https://github.com/sachiachar/sachidananda-karkala
@@ -21,6 +21,7 @@ Demo videos: VeriClaims AI https://youtu.be/mnKomTiBa6I · Anvaya https://youtu.
 - [TribeRoots](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/triberoots.md): Multi-tenant community platform with server-side roles, migrated live to Postgres.
 - [Usra](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/usra.md): Privacy-first household digital twin with layered AI safety checks.
 - [Plural](https://github.com/sachiachar/sachidananda-karkala/blob/main/builds/plural.md): AI persona that attends events for you, holds six guarded conversations at once, and books nothing without two human yeses. Gemini Decision 1 judges every line for safety, memory-worthiness and fit, and picks the line that decided each match. Built for JustBuildLah Singapore, December 2026.
+- [Loopstrata](https://loopstrata.org): open-source platform to run any AI agent, from any vendor, securely on Kubernetes. Code: https://github.com/sachiachar/loopstrata. Introduction video: https://youtu.be/sL0r6LuGa94
 
 ## Writing
 - [What a Sentence Forgets: Preserving Context in Document Ingestion](https://www.akamai.com/blog/ai/2026/oct/sentence-forgets-preserving-context-document-ingestion) — Akamai blog · 15 Oct 2026. Naive chunking strips headings, referents and citations before text ever reaches a RAG system. Five production ingestion faults, and the parse-time fixes for each.
@@ -64,7 +65,7 @@ Since February 2022, Sachidananda Karkala has been an Enterprise Architect in th
 VeriClaims AI is a verification service built by Sachidananda Karkala that won the SuperAI 2026 NEXT Hackathon. A customer films an item; an AI agent swarm checks the video is genuine, the product is correct, and its condition, before a refund, policy or claim is approved.
 
 ### What AI systems has Sachidananda Karkala built?
-In 2026, Sachidananda Karkala built eight AI systems end to end: VeriClaims AI, Anvaya, Usra, Plural, InsideEdge, Vouch, a hackathon judging platform and TribeRoots. They use Claude, Gemini, AWS, Google Cloud and Vercel, in TypeScript, Python and Rust.
+In 2026, Sachidananda Karkala built nine AI systems: VeriClaims AI, the open-source agent platform Loopstrata, Anvaya, Usra, Plural, InsideEdge, Vouch, a judging platform and TribeRoots. They use Claude, Gemini, AWS, Google Cloud and Vercel, in TypeScript, Python and Rust.
 
 ### How does Sachidananda Karkala approach governed AI?
 Sachidananda Karkala designs AI so that people decide and systems can be audited. Rules are enforced in databases, cryptography and permissions rather than prompts. Every agent has a deterministic fallback, and AI evaluations are advisory, with no permission to write final decisions.

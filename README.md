@@ -4,7 +4,7 @@
 
 Governed, auditable, cost-aware AI: shared inference, autonomous multi-agent systems, knowledge you can measure, and the identity layer that holds it all together.
 
-| 8 | 7 | 3 | 3 |
+| 9 | 7 | 3 | 3 |
 |:---:|:---:|:---:|:---:|
 | **systems built in 2026** | **proposed reference designs** | **clouds in production** — AWS · Google Cloud · Vercel | **languages** — TypeScript · Python · Rust |
 
@@ -32,6 +32,10 @@ Working systems, not slideware — from live products to deployed platforms and 
 
 An agent swarm decides returns, insurance cover and claims on evidence instead of trust. Video is sealed on the device with a hash chain and signature; integrity is always a cryptographic verdict, never an LLM's opinion. A second swarm researches new fraud tactics every night.
 `Claude vision` `AWS Bedrock AgentCore` `Vercel Workflows` `DynamoDB` · **[Demo video](https://youtu.be/mnKomTiBa6I)**
+
+### [Loopstrata](https://loopstrata.org) — any agent, any vendor, one platform
+Open-source platform to run every team's AI agents on Kubernetes. Agents hold no keys; every call is checked outside the sandbox, and people keep the decisions.
+`Go` `Kubernetes CRDs` `Agent sandboxes` · **[Code on GitHub](https://github.com/sachiachar/loopstrata)** · **[Introduction video](https://youtu.be/sL0r6LuGa94)**
 
 ### [Anvaya](builds/anvaya.md) — a governed multi-agent system for family finances
 An AI companion that helps families find what a loved one left behind. Fifteen agents run inside budgets behind one gateway; a guardian watches every loop; nothing is released without two human reviewers. 803 automated tests, and 7 of 7 forged certificates caught on the evaluation set.
